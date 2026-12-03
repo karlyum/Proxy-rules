@@ -1,0 +1,15 @@
+# ===== Stripchat =====
+
+# Main website
+DOMAIN-SUFFIX,stripchat.com
+
+# Video CDN
+DOMAIN-SUFFIX,doppiocdn.com
+DOMAIN-SUFFIX,doppiocdn.media
+
+# Images
+DOMAIN-SUFFIX,strpst.com
+
+# Static resources
+DOMAIN-SUFFIX,chapturist.com
+DOMAIN-SUFFIX,strpssts-ana.com
