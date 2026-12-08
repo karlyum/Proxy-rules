@@ -1,9 +1,12 @@
-# X / Twitter
+# X (Twitter) Core Services and Media CDN
+
+# Core
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
-DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,t.co
 
-# X 视频及直播
+# Media CDN
+DOMAIN-SUFFIX,twimg.com
+
+# Live Streaming
 DOMAIN-SUFFIX,pscp.tv
-DOMAIN-SUFFIX,periscope.tv
